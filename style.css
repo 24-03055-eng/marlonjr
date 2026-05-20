@@ -1165,4 +1165,25 @@ footer{
     height:220px;
   }
 
+}/* MOBILE NAV FIX */
+
+@media(max-width:768px){
+
+  nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+  }
+
+  nav ul{
+    display:flex !important;
+    gap:12px;
+    align-items:center;
+  }
+
+  nav a{
+    font-size:.7rem;
+    padding:8px 10px;
+  }
+
 }
