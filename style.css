@@ -1186,4 +1186,40 @@ footer{
     padding:8px 10px;
   }
 
+}/* ========================================= */
+/* FORCE SHOW MOBILE NAVIGATION */
+/* ========================================= */
+
+@media screen and (max-width:1000px){
+
+  nav{
+    display:flex !important;
+    justify-content:space-between !important;
+    align-items:center !important;
+    padding:20px 24px !important;
+  }
+
+  nav ul{
+    display:flex !important;
+    flex-direction:row !important;
+    align-items:center !important;
+    gap:10px !important;
+    list-style:none !important;
+  }
+
+  nav ul li{
+    display:block !important;
+  }
+
+  nav a{
+    display:block !important;
+    font-size:.72rem !important;
+    padding:8px 10px !important;
+    white-space:nowrap !important;
+  }
+
+  .logo{
+    font-size:.8rem !important;
+  }
+
 }
