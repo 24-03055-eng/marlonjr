@@ -1187,39 +1187,43 @@ footer{
   }
 
 }/* ========================================= */
-/* FORCE SHOW MOBILE NAVIGATION */
+/* MOBILE NAV FIX */
 /* ========================================= */
 
 @media screen and (max-width:1000px){
 
   nav{
-    display:flex !important;
-    justify-content:space-between !important;
-    align-items:center !important;
-    padding:20px 24px !important;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 18px;
+    width:100%;
+  }
+
+  .logo{
+    font-size:.8rem;
+    flex-shrink:0;
   }
 
   nav ul{
     display:flex !important;
-    flex-direction:row !important;
-    align-items:center !important;
-    gap:10px !important;
-    list-style:none !important;
+    flex-direction:row;
+    align-items:center;
+    gap:6px;
+    list-style:none;
+    margin:0;
+    padding:0;
   }
 
   nav ul li{
-    display:block !important;
+    display:block;
   }
 
   nav a{
-    display:block !important;
-    font-size:.72rem !important;
-    padding:8px 10px !important;
-    white-space:nowrap !important;
-  }
-
-  .logo{
-    font-size:.8rem !important;
+    display:block;
+    font-size:.65rem;
+    padding:6px 8px;
+    white-space:nowrap;
   }
 
 }
